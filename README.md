@@ -216,6 +216,8 @@ The project is organized into the following directories:
 
 ```bash
 pip install -r requirements.txt
+
+
 ## Performance Results
 
 The project evaluates the performance of parallel programs using execution-time measurements.
@@ -233,3 +235,17 @@ The graphs in the `figures/` directory help visualize execution time, speedup, e
 - MPI for message passing and communication between processes.
 - CSV files for storing execution times and performance metrics.
 - Graphs for visualizing speedup, efficiency, and overhead.
+
+
+
+## Performance Analysis
+
+This section discusses the performance results obtained from the parallel programs.
+
+[Explain how execution time changes as the number of processes increases.]
+
+[Discuss the speedup and efficiency results.]
+
+[Explain the overhead observed during parallel execution.]
+
+[Compare the performance of the different MPI programs and discuss the results.]

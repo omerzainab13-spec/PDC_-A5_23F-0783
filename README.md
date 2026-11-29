@@ -197,3 +197,14 @@ PDC-A4-23F-0776/
 ## Commit History Note
 
 The repository contains a sequence of meaningful commits corresponding to the incremental development of the MPI programs, the performance harness, the metrics engine, and the visualisation scripts. A bulk upload or commits made within a single hour would receive zero marks for the history component; therefore development was deliberately spread across multiple sessions.
+## Project Structure
+
+The project is organized into the following directories:
+
+- `src/` – Contains the main Python source code.
+- `mpi_programs/` – Contains the MPI programs implemented for the assignment.
+- `results/` – Stores raw timing data and calculated performance metrics.
+- `figures/` – Contains graphs and visualizations of the results.
+- `requirements.txt` – Lists the Python dependencies.
+- `README.md` – Provides project documentation and instructions.
+- `.gitignore` – Specifies files and directories Git should ignore.

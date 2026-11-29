@@ -216,3 +216,13 @@ The project is organized into the following directories:
 
 ```bash
 pip install -r requirements.txt
+## Performance Results
+
+The project evaluates the performance of parallel programs using execution-time measurements.
+
+The results are stored in the `results/` directory:
+
+- `raw_timings.csv` contains the recorded execution times.
+- `metrics.csv` contains the calculated performance metrics.
+
+The graphs in the `figures/` directory help visualize execution time, speedup, efficiency, and overhead.

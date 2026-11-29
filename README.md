@@ -208,3 +208,11 @@ The project is organized into the following directories:
 - `requirements.txt` – Lists the Python dependencies.
 - `README.md` – Provides project documentation and instructions.
 - `.gitignore` – Specifies files and directories Git should ignore.
+## Installation
+
+1. Clone or download this repository.
+2. Open the project folder in your terminal.
+3. Install the required Python packages:
+
+```bash
+pip install -r requirements.txt

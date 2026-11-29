@@ -226,3 +226,10 @@ The results are stored in the `results/` directory:
 - `metrics.csv` contains the calculated performance metrics.
 
 The graphs in the `figures/` directory help visualize execution time, speedup, efficiency, and overhead.
+## Technologies Used
+
+- Python for performance analysis and data processing.
+- C for implementing parallel programs.
+- MPI for message passing and communication between processes.
+- CSV files for storing execution times and performance metrics.
+- Graphs for visualizing speedup, efficiency, and overhead.

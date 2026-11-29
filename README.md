@@ -238,7 +238,7 @@ The graphs in the `figures/` directory help visualize execution time, speedup, e
 
 
 
-## Performance Analysis
+## Performance Analysises
 
 This section discusses the performance results obtained from the parallel programs.
 

@@ -1,10 +1,10 @@
-# PDC-A4-23F-0776
+# PDC-A4-23F-0783
 
 **Parallel and Distributed Computing – Assignment 4**  
 **Programming Using the Message-Passing Paradigm (Chapter 6) + Performance Analysis**
 
-**Student:** Nawal  
-**Roll Number:** 23F-0776  
+**Student:** Zainab Omer  
+**Roll Number:** 23F-0783
 
 ---
 
